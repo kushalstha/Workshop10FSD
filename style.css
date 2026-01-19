@@ -1,0 +1,80 @@
+/* style.css */
+
+/* Page background */
+body {
+    background-color: mintcream;
+    font-family: Arial, sans-serif;
+    color: #006400; /* dark green for text */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Form container */
+form {
+    background-color: white;
+    padding: 30px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+/* Headings */
+h2 {
+    text-align: right;
+    color: green;
+}
+
+/* Input fields */
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px 0;
+    border: 1px solid grey;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #228B22; /* slightly lighter green on hover */
+}
+
+/* Links */
+a {
+    color: green;
+    text-decoration: none;
+    margin-top: 15px;  /* adds space below the form */
+    font-size: 14px;
+
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Error / success messages */
+p {
+    text-align: center;
+    font-weight: bold;
+}
+
+p[style*="red"] {
+    color: red;
+}
+
+p[style*="green"] {
+    color: green;
+}
